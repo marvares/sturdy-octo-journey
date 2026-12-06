@@ -62,3 +62,17 @@ figcaption span{color:var(--muted);font-size:.9rem;padding-top:.25rem}
 @media(max-width:48rem){.nav{align-items:flex-start;flex-direction:column;gap:.55rem}.hero-grid{grid-template-columns:minmax(0,1fr) minmax(7rem,.37fr);gap:1.3rem}.portrait{align-self:start}.split{gap:1.7rem}.shelf{gap:1.1rem}}
 @media(max-width:34rem){.wrap{width:calc(100% - 2rem)}.hero-grid,.split,.shelf,.proof-grid{grid-template-columns:1fr}.hero-grid{padding-block:2.45rem;gap:1.65rem}.portrait{width:100%;display:grid;grid-template-columns:4.25rem 1fr;align-items:center;gap:.8rem}.portrait img{border-width:2px}.portrait figcaption{margin:0}.proof-grid{gap:.7rem}.shelf{gap:1.35rem}.nav nav{gap:.02rem .83rem}.nav nav a{font-size:.875rem}.button{max-width:100%}}
 .example{max-width:58rem}.example .intro{margin-bottom:1.65rem}.example h1{font-size:clamp(2.5rem,5.2vw,4.75rem)}.example h2{font-size:clamp(1.65rem,3.4vw,2.35rem);margin-top:1.75rem}.table-scroll{overflow-x:auto}.example table{width:100%;border-collapse:collapse;text-align:left;min-width:27rem}.example caption{text-align:left;font-weight:700;margin-bottom:.5rem}.example th,.example td{padding:.55rem .55rem .55rem 0;border-bottom:1px solid var(--line)}.example thead{color:var(--navy)}pre{overflow:auto;padding:1rem;background:var(--pale);border-radius:5px;line-height:1.5}code{font-size:.92rem}
+
+/* Follow Academic's saved light/night/automatic mode on custom pages, too. */
+html.sepia-dark { color-scheme: dark; --ink:#f5e7d7; --muted:#dbc4ad; --navy:#fff3e3; --blue:#f6c795; --pale:#433126; --line:#6b5140; --white:#392b23; --gold:#f6c795; }
+html.sepia-dark body { background:#2c211b; }
+html.sepia-dark .hero { background:linear-gradient(115deg,#2c211b 35%,#433126); }
+html.sepia-dark .eyebrow { color:var(--gold); }
+html.sepia-dark .note, html.sepia-dark .skip { background:var(--white); }
+html.sepia-dark .portrait img { border-color:var(--white); box-shadow:0 0 0 1px #aa8268,0 14px 30px #211611; }
+html.sepia-dark .contact { background:#392b23; border-top:1px solid var(--line); }
+html.sepia-dark .button { background:var(--gold); color:#302016; }
+html.sepia-dark .button:hover { background:#ffe2b9; }
+html.sepia-dark .example pre, html.sepia-dark .example code { color:var(--ink); background:var(--white); border-color:var(--line); }
+html.sepia-dark .example table th,html.sepia-dark .example table td { border-color:var(--line); }
+html.sepia-dark a:focus-visible { outline-color:var(--gold); }

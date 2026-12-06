@@ -1,0 +1,38 @@
+
+/* House palette shared with the standalone covers. Keep semantic alerts intact. */
+html { color: #362921; }
+body { color-scheme: light; --sepia-bg: #faf4ea; --sepia-paper: #fffbf5; --sepia-soft: #f1e5d6; --sepia-edge: #ddcbb5; --sepia-field: #9e7d62; --sepia-text: #362921; --sepia-heading: #3c2b20; --sepia-muted: #5f4d3e; --sepia-accent: #874225; --sepia-hover: #6e3018; --sepia-focus: #874225; --sepia-button-text: #fffbf5; }
+body.dark {
+  color-scheme: dark; --sepia-bg: #2c211b; --sepia-paper: #392b23; --sepia-soft: #433126; --sepia-edge: #6b5140; --sepia-field: #aa8268; --sepia-text: #f5e7d7; --sepia-heading: #fff3e3; --sepia-muted: #dbc4ad; --sepia-accent: #f6c795; --sepia-hover: #ffe2b9; --sepia-focus: #f6c795; --sepia-button-text: #302016;
+}
+body, body.dark { background: var(--sepia-bg); color: var(--sepia-text); }
+body :is(h1,h2,h3,h4,h5,h6), body.dark :is(h1,h2,h3,h4,h5,h6) { color: var(--sepia-heading); }
+.article-style a { text-decoration: underline; text-underline-offset: .18em; }
+body.dark a:not(.btn):not(.badge):not(.nav-link):not(.navbar-brand) { color: var(--sepia-accent); }
+body.dark a:not(.btn):not(.badge):hover { color: var(--sepia-hover); }
+body :is(.navbar,.navbar-collapse,.dropdown-menu,.card,.modal-content,.search-results) { background-color: var(--sepia-paper); color: var(--sepia-text); }
+body.dark :is(.navbar,.navbar-collapse,.dropdown-menu,.card,.modal-content,.search-results) { background-color: var(--sepia-paper); color: var(--sepia-text); }
+body :is(.dropdown-item,.navbar .nav-link,.navbar-brand), body.dark :is(.dropdown-item,.navbar .nav-link,.navbar-brand) { color: var(--sepia-text); }
+.navbar .navbar-nav .nav-link.active, .navbar .dropdown-item.active, .navbar .dropdown-item-active { color: var(--sepia-accent) !important; }
+body :is(.dropdown-item:hover,.dropdown-item:focus,.dropdown-item.active) { background-color: var(--sepia-soft); color: var(--sepia-hover); }
+body.dark .navbar-toggler { color: var(--sepia-heading); }
+body :is(.article-metadata,.article-metadata a,.article-metadata a:visited,.site-footer,.article-widget .card-text) { color: var(--sepia-muted); }
+body .home-section:nth-of-type(odd), body.dark .home-section:nth-of-type(odd) { background-color: var(--sepia-bg); }
+body .home-section:nth-of-type(even), body.dark .home-section:nth-of-type(even) { background-color: var(--sepia-soft); }
+body :is(.form-control,.form-control:focus,.form-control:disabled,.custom-select), body.dark :is(.form-control,.form-control:focus,.custom-select) {
+  color: var(--sepia-text); background: var(--sepia-paper); border-color: var(--sepia-field);
+}
+body .form-control::placeholder, body.dark .form-control::placeholder { color: var(--sepia-muted); opacity: 1; }
+body .btn-primary, body.dark .btn-primary { background: var(--sepia-accent); color: var(--sepia-button-text); border-color: var(--sepia-accent); }
+body .btn-primary:hover, body.dark .btn-primary:hover { background: var(--sepia-hover); color: var(--sepia-button-text); border-color: var(--sepia-hover); }
+body .btn-outline-primary, body.dark .btn-outline-primary { color: var(--sepia-accent); border-color: var(--sepia-accent); }
+body .btn-outline-primary:hover, body.dark .btn-outline-primary:hover { color: var(--sepia-button-text); background: var(--sepia-accent); border-color: var(--sepia-accent); }
+body :is(.page-link,.badge-light), body.dark :is(.page-link,.badge-light) { color: var(--sepia-accent); background: var(--sepia-paper); border-color: var(--sepia-field); }
+body .page-item.active .page-link, body.dark .page-item.active .page-link { color: var(--sepia-button-text); background: var(--sepia-accent); border-color: var(--sepia-accent); }
+body :is(.card,hr,.article-tags,.docs-toc,.modal-header,.modal-footer) { border-color: var(--sepia-edge); }
+body table > :is(thead, tbody, tfoot) > tr > :is(th, td) { border-color: var(--sepia-edge); }
+body table > tbody > tr:nth-child(odd) > :is(td,th), body.dark table > tbody > tr:nth-child(odd) > :is(td,th) { background-color: var(--sepia-soft); }
+body table > tbody > tr:hover > :is(td,th), body.dark table > tbody > tr:hover > :is(td,th) { background-color: var(--sepia-paper); }
+body pre, body.dark pre { border-color: var(--sepia-edge); background: var(--sepia-soft); color: var(--sepia-text); }
+body code:not(.hljs), body.dark code:not(.hljs) { color: var(--sepia-hover); background: var(--sepia-soft); }
+body :is(a,button,input,select,textarea,[tabindex]):focus-visible { outline: 2px solid var(--sepia-focus) !important; outline-offset: 3px; }

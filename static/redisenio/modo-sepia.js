@@ -1,0 +1,1 @@
+(()=>{const setting=window.matchMedia('(prefers-color-scheme: dark)');function sync(){let mode='2';try{mode=localStorage.getItem('dark_mode')||'2'}catch{}document.documentElement.classList.toggle('sepia-dark',mode==='1'||(mode==='2'&&setting.matches))}sync();if(setting.addEventListener)setting.addEventListener('change',sync);window.addEventListener('storage',sync);})();

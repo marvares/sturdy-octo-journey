@@ -1,0 +1,12 @@
+name = "Perú Psicosocial · Sepia"
+light = true
+primary = "#874225"
+link = "#874225"
+link_hover = "#6e3018"
+background = "#faf4ea"
+menu_primary = "#fffbf5"
+menu_text = "#362921"
+menu_text_active = "#874225"
+menu_title = "#3c2b20"
+home_section_odd = "#faf4ea"
+home_section_even = "#f1e5d6"
