@@ -1,0 +1,20 @@
+<!doctype html><html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://www.perupsicosocial.pe/ejemplo-r.html"><title>Ejemplo comentado en R | Perú Psicosocial</title><link rel="stylesheet" href="/redisenio/style.css"></head><body>
+<a class="skip" href="#principal">Saltar al contenido</a><header class="masthead"><div class="wrap nav"><a class="brand" href="/">Perú<span>Psicosocial</span></a><nav aria-label="Menú principal"><a href="/#tesis">Volver a asesoría de tesis</a></nav></div></header>
+<main id="principal" tabindex="-1" class="wrap block example"><p class="eyebrow">Material de práctica · Datos ficticios</p><h1>Cómo leer una tabla de encuesta en R</h1><p class="intro">¿En qué preguntas conviene profundizar? Este ejemplo calcula cuántas personas respondieron 4 o 5 en una escala de 1 a 5. Los valores vacíos no entran en el cálculo.</p>
+<div class="table-scroll"><table><caption>Resultados de la encuesta ficticia</caption><thead><tr><th scope="col">Indicador</th><th scope="col">Válidas</th><th scope="col">Favorables</th><th scope="col">Porcentaje</th></tr></thead><tbody><tr><th scope="row">Claridad de funciones</th><td>5</td><td>3</td><td>60 %</td></tr><tr><th scope="row">Retroalimentación útil</th><td>5</td><td>2</td><td>40 %</td></tr></tbody></table></div>
+<h2>Código reproducible</h2><pre><code>encuesta &lt;- data.frame(
+  claridad = c(5, 4, 4, 3, 2, NA),
+  retroalimentacion = c(4, 4, 3, 2, 1, NA)
+)
+
+resumen &lt;- function(x) {
+  validas &lt;- sum(!is.na(x))
+  favorables &lt;- sum(x &gt;= 4, na.rm = TRUE)
+  c(validas = validas, favorables = favorables,
+    porcentaje = if (validas &gt; 0) 100 * favorables / validas else NA_real_)
+}
+
+t(vapply(encuesta, resumen, numeric(3)))</code></pre>
+<h2>Qué podemos concluir</h2><p>En este ejemplo, menos personas reportaron recibir retroalimentación útil que tener claras sus funciones. Eso permite formular una pregunta de seguimiento: ¿en qué situaciones cuesta recibir retroalimentación a tiempo? La tabla no nos dice por qué ocurre ni permite generalizar con cinco respuestas.</p>
+<a class="textlink" href="/#contacto">Conversar sobre mi análisis</a></main>
+<footer><div class="wrap foot"><strong>Perú Psicosocial</strong><p>Ejemplo ilustrativo con datos ficticios.</p></div></footer></body></html>

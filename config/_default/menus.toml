@@ -76,10 +76,6 @@
   url = "#posts"
   weight = 60
   
-  #[[main]]
-  #name = "Otros"
-  #url = "#X_files"
-  #weight = 84
 
 [[main]]
   name = "Obra Escrita"

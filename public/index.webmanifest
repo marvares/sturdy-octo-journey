@@ -2,8 +2,8 @@
   "name": "Martín Vargas Estrada",
   "short_name": "Martín Vargas Estrada",
   "lang": "es",
-  "theme_color": "#2962ff",
-  "background_color": "#2962ff",
+  "theme_color": "",
+  "background_color": "",
   "icons": [{
     "src": "/images/icon_hu4977141dd009e7cdad9ae62f559b4f3e_3337_192x192_fill_lanczos_center_2.png",
     "sizes": "192x192",
