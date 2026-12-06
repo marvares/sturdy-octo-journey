@@ -132,3 +132,5 @@ Por último, es importante tomar en cuenta que muchas veces lo que estamos llama
 - [Comparte en LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.perupsicosocial.pe/post/data_wrangling/&title=Preparando%20tus%20Datos&summary=&source=)
 - [Comparte en Twitter](https://twitter.com/intent/tweet?text=Les%20comparto%20un%20art%C3%ADculo%20interesante%3A%0Ahttps%3A//www.perupsicosocial.pe/post/data_wrangling/)
 - [Comparte vía correo](mailto:?subject=Interesante%20Art%C3%ADculo&body=Comparto%20un%20art%C3%ADculo%20interesante%3A%20https%3A//www.perupsicosocial.pe/post/data_wrangling/)
+
+¿Quieres aplicar esto a tu propia investigación? [Conoce la asesoría de tesis](/asesoria-de-tesis/).

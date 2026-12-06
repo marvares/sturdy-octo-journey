@@ -1,4 +1,4 @@
-{{ if and .IsHome (eq site.Language.Lang "es") }}{{ partial "portada-sepia.html" . }}{{ else }}
+{{ if and .IsHome (eq site.Language.Lang "es") }}{{ partial "portada-sepia.html" . }}{{ else if .Params.pagina_asesoria }}{{ partial "asesoria-sepia.html" . }}{{ else }}
 <!DOCTYPE html>
 {{- $language_code := site.LanguageCode | default "en-us" -}}
 <html lang="{{$language_code}}" {{ if in site.Data.i18n.rtl.rtl $language_code }}dir="rtl"{{end}}>
